@@ -424,3 +424,68 @@ footer {
     margin-top: 20px;
 }
 
+
+/****** Troubleshooting Page ******/
+
+#troubleshooting h2 {
+    color: #e4b56f;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+#troubleshooting>p {
+    margin-bottom: 30px;
+}
+
+/****** Troubleshooting Cards Grid ******/
+
+.troubleshooting-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/****** Troubleshooting Cards ******/
+
+.troubleshooting-grid article {
+    background-color: #37312a;
+    padding: 25px;
+    border: 1px solid #51483d;
+    border-radius: 6px;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.troubleshooting-grid article h3 {
+    color: #e4b56f;
+    margin-top: 0;
+}
+
+.troubleshooting-grid ol {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.troubleshooting-grid li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/****** Troubleshooting Hover Effect ******/
+
+.troubleshooting-grid article:hover {
+    transform: translateY(-5px);
+    border-color: #e4b56f;
+    box-shadow: 0 0 12px rgba(228, 181, 111, 0.3);
+}
+
+/****** Troubleshooting Mobile Layout ******/
+
+@media (max-width: 768px) {
+    .troubleshooting-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .troubleshooting-grid article {
+        padding: 20px;
+    }
+}
