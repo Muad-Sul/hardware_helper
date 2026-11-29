@@ -714,3 +714,17 @@ footer {
         padding: 20px;
     }
 }
+
+
+/****** Contact Form Feedback ******/
+
+#contact-feedback:not(:empty) {
+    background-color: #24211e;
+    color: #e4b56f;
+    border: 1px solid #e4b56f;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 20px;
+    text-align: center;
+    line-height: 1.6;
+}
