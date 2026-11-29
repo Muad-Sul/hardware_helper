@@ -195,3 +195,27 @@ if (hardwareSearch) {
     });
 }
 
+
+/****** FAQ Accordion ******/
+
+// Find all FAQ question buttons
+const faqQuestions = document.querySelectorAll(".faq-question");
+
+// Add a click event to each question
+faqQuestions.forEach(function (question) {
+
+    question.addEventListener("click", function () {
+
+        // Find the answer connected to this question
+        const answerId = question.getAttribute("aria-controls");
+        const answer = document.getElementById(answerId);
+
+        // Toggle the answer's visibility
+        answer.hidden = !answer.hidden;
+
+        // Update the accessibility attribute
+        question.setAttribute("aria-expanded", String(!answer.hidden));
+
+    });
+
+});

@@ -581,3 +581,40 @@ footer {
         padding: 20px;
     }
 }
+
+
+/****** FAQ Accordion Buttons ******/
+
+.faq-question {
+    background: none;
+    border: none;
+    color: #e4b56f;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: inherit;
+    text-align: left;
+    width: 100%;
+    padding: 0;
+    cursor: pointer;
+}
+
+/****** FAQ Button Hover ******/
+
+.faq-question:hover {
+    color: #f3cb91;
+}
+
+/****** FAQ Keyboard Accessibility ******/
+
+.faq-question:focus-visible {
+    outline: 2px solid #e4b56f;
+    outline-offset: 5px;
+}
+
+/****** FAQ Answer ******/
+
+.faq-answer {
+    color: #f5eadb;
+    margin-top: 15px !important;
+    line-height: 1.6;
+}
