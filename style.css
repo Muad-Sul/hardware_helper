@@ -618,3 +618,99 @@ footer {
     margin-top: 15px !important;
     line-height: 1.6;
 }
+
+
+
+/****** Contact Page ******/
+
+#contact {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #37312a;
+    padding: 30px;
+    border: 1px solid #51483d;
+    border-radius: 8px;
+}
+
+#contact h2 {
+    color: #e4b56f;
+    margin-top: 0;
+}
+
+#contact > p {
+    margin-bottom: 25px;
+}
+
+/****** Contact Form ******/
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#contact-form label {
+    color: #e4b56f;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    background-color: #24211e;
+    color: #f5eadb;
+    border: 1px solid #75634b;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#contact-form textarea {
+    resize: vertical;
+}
+
+/****** Contact Form Focus Effect ******/
+
+#contact-form input:focus,
+#contact-form select:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #e4b56f;
+    box-shadow: 0 0 8px rgba(228, 181, 111, 0.4);
+}
+
+/****** Contact Submit Button ******/
+
+#contact-form button {
+    background-color: #e4b56f;
+    color: #24211e;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+#contact-form button:hover {
+    background-color: #f3cb91;
+}
+
+#contact-form button:focus-visible {
+    outline: 3px solid #f3cb91;
+    outline-offset: 3px;
+}
+
+/****** Contact Mobile Layout ******/
+
+@media (max-width: 600px) {
+    #contact {
+        padding: 20px;
+    }
+}

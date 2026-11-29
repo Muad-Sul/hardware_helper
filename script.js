@@ -219,3 +219,51 @@ faqQuestions.forEach(function (question) {
     });
 
 });
+
+
+
+/****** Contact Form Validation ******/
+
+// Find the contact form
+const contactForm = document.getElementById("contact-form");
+
+// Only run this code on the Contact page
+if (contactForm) {
+
+    contactForm.addEventListener("submit", function (event) {
+
+        // Prevent the page from refreshing
+        event.preventDefault();
+
+        // Get the form values
+        const name = document.getElementById("contact-name").value.trim();
+        const email = document.getElementById("contact-email").value.trim();
+        const subject = document.getElementById("contact-subject").value;
+        const message = document.getElementById("contact-message").value.trim();
+
+        // Find the feedback message
+        const feedback = document.getElementById("contact-feedback");
+
+        // Check that all fields are filled out
+        if (name === "" || email === "" || subject === "" || message === "") {
+            feedback.textContent = "Please fill out all fields.";
+            return;
+        }
+
+        // Check the email format
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(email)) {
+            feedback.textContent = "Please enter a valid email address.";
+            return;
+        }
+
+        // Display confirmation
+        feedback.textContent =
+            "Form validated successfully! This is a demo, so your message was not sent.";
+
+        // Clear the form
+        contactForm.reset();
+
+    });
+}
