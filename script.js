@@ -267,3 +267,38 @@ if (contactForm) {
 
     });
 }
+
+/****** Dark and Light Mode Toggle ******/
+
+// Find the theme toggle button
+const themeToggle = document.getElementById("theme-toggle");
+
+// Only run if the button exists on this page
+if (themeToggle) {
+
+    themeToggle.addEventListener("click", function () {
+
+        // Add or remove the light-mode class
+        document.body.classList.toggle("light-mode");
+
+        // Check which theme is currently active
+        const isLightMode = document.body.classList.contains("light-mode");
+
+        // Update the button text
+        if (isLightMode) {
+            themeToggle.textContent = "Dark Mode";
+        } else {
+            themeToggle.textContent = "Light Mode";
+        }
+
+        // Save the user's preference
+        localStorage.setItem("theme", isLightMode ? "light" : "dark");
+
+    });
+
+    // Restore the saved theme when the page loads
+    if (localStorage.getItem("theme") === "light") {
+        document.body.classList.add("light-mode");
+        themeToggle.textContent = "Dark Mode";
+    }
+}

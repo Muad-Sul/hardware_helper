@@ -728,3 +728,103 @@ footer {
     text-align: center;
     line-height: 1.6;
 }
+
+
+/****** Theme Toggle Button ******/
+
+#theme-toggle {
+    background-color: #24211e;
+    color: #e4b56f;
+    border: 1px solid #e4b56f;
+    border-radius: 5px;
+    padding: 8px 18px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/****** Theme Toggle Hover ******/
+
+#theme-toggle:hover {
+    background-color: #e4b56f;
+    color: #24211e;
+}
+
+/****** Theme Toggle Keyboard Focus ******/
+
+#theme-toggle:focus-visible {
+    outline: 3px solid #f3cb91;
+    outline-offset: 3px;
+}
+
+
+
+/****** Light Mode Theme ******/
+
+/* Main Background */
+body.light-mode {
+    background-color: #f2e9db;
+    color: #33291f;
+}
+
+/* Header and Footer */
+body.light-mode header,
+body.light-mode footer {
+    background-color: #e5d5bf;
+    color: #33291f;
+}
+
+/* Website Name and Headings */
+body.light-mode header h1,
+body.light-mode #welcome h2,
+body.light-mode #features h2,
+body.light-mode #features article h3 {
+    color: #865213;
+}
+
+/* Navigation Links */
+body.light-mode nav a {
+    color: #33291f;
+}
+
+body.light-mode nav a:hover {
+    color: #865213;
+}
+
+/* Homepage Sections and Cards */
+body.light-mode #welcome,
+body.light-mode #features article {
+    background-color: #fffaf1;
+    color: #33291f;
+    border-color: #c8aa83;
+}
+
+/* Start Diagnosis Button */
+body.light-mode #welcome a {
+    background-color: #865213;
+    color: #ffffff;
+}
+
+body.light-mode #welcome a:hover {
+    background-color: #a76a20;
+}
+
+/* Feature Card Hover */
+body.light-mode .feature-grid article:hover {
+    border-color: #865213;
+    box-shadow: 0 0 12px rgba(134, 82, 19, 0.3);
+}
+
+/* Theme Toggle Button */
+body.light-mode #theme-toggle {
+    background-color: #fffaf1;
+    color: #865213;
+    border-color: #865213;
+}
+
+body.light-mode #theme-toggle:hover {
+    background-color: #865213;
+    color: #ffffff;
+}
