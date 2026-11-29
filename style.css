@@ -828,3 +828,69 @@ body.light-mode #theme-toggle:hover {
     background-color: #865213;
     color: #ffffff;
 }
+
+
+/****** Light Mode - Troubleshooting Text ******/
+
+body.light-mode #troubleshooting {
+    color: #33291f;
+}
+
+body.light-mode .troubleshooting-grid article {
+    color: #33291f;
+}
+
+body.light-mode .troubleshooting-grid li {
+    color: #33291f;
+}
+
+/****** Troubleshooting Video Section ******/
+
+#troubleshooting-video {
+    margin-top: 40px;
+    padding: 25px;
+    background-color: #37312a;
+    border: 1px solid #51483d;
+    border-radius: 6px;
+}
+
+#troubleshooting-video h2 {
+    color: #e4b56f;
+}
+
+#troubleshooting-video p {
+    color: #f5eadb;
+}
+
+/****** Light Mode - Troubleshooting Video ******/
+
+body.light-mode #troubleshooting-video {
+    background-color: #fffaf1;
+    border-color: #c8aa83;
+}
+
+body.light-mode #troubleshooting-video h2 {
+    color: #865213;
+}
+
+body.light-mode #troubleshooting-video p {
+    color: #33291f;
+}
+
+
+/****** Light Mode - Troubleshooting Page ******/
+
+body.light-mode .troubleshooting-grid article {
+    background-color: #fffaf1;
+    color: #33291f;
+    border-color: #c8aa83;
+}
+
+body.light-mode .troubleshooting-grid article h3 {
+    color: #865213;
+}
+
+body.light-mode .troubleshooting-grid li {
+    color: #33291f;
+}
+
