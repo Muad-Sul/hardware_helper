@@ -500,7 +500,7 @@ footer {
     margin-top: 0;
 }
 
-#resources > p {
+#resources>p {
     margin-bottom: 30px;
 }
 
@@ -637,7 +637,7 @@ footer {
     margin-top: 0;
 }
 
-#contact > p {
+#contact>p {
     margin-bottom: 25px;
 }
 
@@ -894,3 +894,105 @@ body.light-mode .troubleshooting-grid li {
     color: #33291f;
 }
 
+
+/****** Responsive Troubleshooting Video ******/
+
+.video-container {
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    margin: 25px auto 0;
+    border: 1px solid #51483d;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/****** Light Mode - Video Container ******/
+
+body.light-mode .video-container {
+    border-color: #c8aa83;
+}
+
+
+/****** Interactive Hardware Diagram ******/
+
+#hardware-diagram {
+    margin-top: 50px;
+    padding: 25px;
+    background-color: #37312a;
+    border: 1px solid #51483d;
+    border-radius: 8px;
+}
+
+#hardware-diagram h2 {
+    color: #e4b56f;
+    margin-top: 0;
+}
+
+#hardware-diagram p {
+    color: #f5eadb;
+}
+
+/****** PC Canvas ******/
+
+#pc-canvas {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 25px auto;
+    background-color: #24211e;
+    border: 1px solid #75634b;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/****** Component Information ******/
+
+#component-info {
+    background-color: #24211e;
+    border-left: 3px solid #e4b56f;
+    border-radius: 4px;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+/****** Light Mode - Hardware Diagram ******/
+
+body.light-mode #hardware-diagram {
+    background-color: #fffaf1;
+    border-color: #c8aa83;
+}
+
+body.light-mode #hardware-diagram h2 {
+    color: #865213;
+}
+
+body.light-mode #hardware-diagram p {
+    color: #33291f;
+}
+
+body.light-mode #pc-canvas {
+    background-color: #f2e9db;
+    border-color: #c8aa83;
+}
+
+body.light-mode #component-info {
+    background-color: #f2e9db;
+    border-left-color: #865213;
+}
+
+/****** Hardware Diagram Mobile Layout ******/
+
+@media (max-width: 600px) {
+    #hardware-diagram {
+        padding: 15px;
+    }
+}

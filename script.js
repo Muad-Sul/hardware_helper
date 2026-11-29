@@ -302,3 +302,136 @@ if (themeToggle) {
         themeToggle.textContent = "Dark Mode";
     }
 }
+
+
+
+/****** Interactive PC Hardware Diagram ******/
+
+// Find the canvas
+const pcCanvas = document.getElementById("pc-canvas");
+
+// Only run this code on the Hardware Guide page
+if (pcCanvas) {
+
+    // Get the drawing tools
+    const ctx = pcCanvas.getContext("2d");
+
+    /****** PC Case ******/
+
+    ctx.fillStyle = "#37312a";
+    ctx.fillRect(80, 40, 640, 370);
+
+    ctx.strokeStyle = "#e4b56f";
+    ctx.lineWidth = 3;
+    ctx.strokeRect(80, 40, 640, 370);
+
+    /****** Motherboard ******/
+
+    ctx.fillStyle = "#52634a";
+    ctx.fillRect(170, 80, 420, 280);
+
+    ctx.strokeStyle = "#a8bd91";
+    ctx.strokeRect(170, 80, 420, 280);
+
+    /****** CPU ******/
+
+    ctx.fillStyle = "#b8b8b8";
+    ctx.fillRect(260, 130, 100, 90);
+
+    ctx.fillStyle = "#24211e";
+    ctx.font = "20px Arial";
+    ctx.fillText("CPU", 290, 182);
+
+    /****** RAM ******/
+
+    ctx.fillStyle = "#e4b56f";
+    ctx.fillRect(390, 110, 35, 140);
+    ctx.fillRect(440, 110, 35, 140);
+
+    ctx.fillStyle = "#24211e";
+    ctx.font = "16px Arial";
+    ctx.fillText("RAM", 388, 275);
+
+    /****** GPU ******/
+
+    ctx.fillStyle = "#303942";
+    ctx.fillRect(210, 290, 340, 55);
+
+    ctx.fillStyle = "#f5eadb";
+    ctx.font = "20px Arial";
+    ctx.fillText("GPU", 355, 325);
+
+    /****** Power Supply ******/
+
+    ctx.fillStyle = "#75634b";
+    ctx.fillRect(600, 300, 100, 90);
+
+    ctx.fillStyle = "#f5eadb";
+    ctx.font = "20px Arial";
+    ctx.fillText("PSU", 632, 353);
+
+
+
+
+    /****** Canvas Component Clicks ******/
+
+    pcCanvas.addEventListener("click", function (event) {
+
+        // Find where the user clicked on the canvas
+        const rect = pcCanvas.getBoundingClientRect();
+
+        // Convert mouse position to canvas coordinates
+        const x = (event.clientX - rect.left) * (pcCanvas.width / rect.width);
+        const y = (event.clientY - rect.top) * (pcCanvas.height / rect.height);
+
+        // Find the paragraph where information will appear
+        const componentInfo = document.getElementById("component-info");
+
+        // Check if the CPU was clicked
+        
+        /****** Detect Hardware Component Clicks ******/
+
+        // CPU
+        if (x >= 260 && x <= 360 && y >= 130 && y <= 220) {
+            componentInfo.textContent =
+                "CPU (Processor): The CPU processes instructions and runs programs.";
+        }
+
+        // RAM
+        else if (
+            ((x >= 390 && x <= 425) || (x >= 440 && x <= 475))
+            && y >= 110 && y <= 250
+        ) {
+            componentInfo.textContent =
+                "RAM (Memory): RAM temporarily stores data that your computer is actively using.";
+        }
+
+        // GPU
+        else if (x >= 210 && x <= 550 && y >= 290 && y <= 345) {
+            componentInfo.textContent =
+                "GPU (Graphics Card): The GPU processes graphics for games, videos, and visual applications.";
+        }
+
+        // PSU
+        else if (x >= 600 && x <= 700 && y >= 300 && y <= 390) {
+            componentInfo.textContent =
+                "PSU (Power Supply): The PSU supplies electrical power to your computer's components.";
+        }
+
+        // Motherboard
+        else if (x >= 170 && x <= 590 && y >= 80 && y <= 360) {
+            componentInfo.textContent =
+                "Motherboard: The motherboard connects the computer's main components and allows them to communicate.";
+        }
+
+        // Empty area
+        else {
+            componentInfo.textContent =
+                "Select a component from the diagram to learn more.";
+        }
+
+
+    });
+
+
+}
