@@ -489,3 +489,95 @@ footer {
         padding: 20px;
     }
 }
+
+
+/****** Resources & FAQ Page ******/
+
+#resources h2,
+#faq h2 {
+    color: #e4b56f;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+#resources > p {
+    margin-bottom: 30px;
+}
+
+#resources h3 {
+    color: #e4b56f;
+    margin-bottom: 20px;
+}
+
+/****** Resources Grid ******/
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.resources-grid article {
+    background-color: #37312a;
+    border: 1px solid #51483d;
+    border-radius: 6px;
+    padding: 25px;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.resources-grid article h4 {
+    color: #e4b56f;
+    margin-top: 0;
+}
+
+.resources-grid article p {
+    margin-bottom: 0;
+}
+
+/****** Resource Card Hover Effect ******/
+
+.resources-grid article:hover {
+    transform: translateY(-5px);
+    border-color: #e4b56f;
+    box-shadow: 0 0 12px rgba(228, 181, 111, 0.3);
+}
+
+/****** FAQ Section ******/
+
+#faq {
+    margin-top: 50px;
+}
+
+.faq-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-container article {
+    background-color: #37312a;
+    border: 1px solid #51483d;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.faq-container h3 {
+    color: #e4b56f;
+    margin: 0 0 10px;
+}
+
+.faq-container p {
+    margin: 0;
+}
+
+/****** Resources Mobile Layout ******/
+
+@media (max-width: 768px) {
+    .resources-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resources-grid article {
+        padding: 20px;
+    }
+}
