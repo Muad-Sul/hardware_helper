@@ -309,7 +309,7 @@ footer {
     margin-top: 0;
 }
 
-#hardware-guide > p {
+#hardware-guide>p {
     margin-bottom: 30px;
 }
 
@@ -410,3 +410,17 @@ footer {
 .hardware-search input::placeholder {
     color: #b8a995;
 }
+
+
+/****** No Hardware Search Results ******/
+
+#no-hardware-results:not([hidden]) {
+    text-align: center;
+    background-color: #37312a;
+    color: #e4b56f;
+    border: 1px solid #75634b;
+    border-radius: 5px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
