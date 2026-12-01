@@ -834,15 +834,7 @@ body.light-mode #theme-toggle:hover {
 
 body.light-mode #troubleshooting {
     color: #33291f;
-}
-
-body.light-mode .troubleshooting-grid article {
-    color: #33291f;
-}
-
-body.light-mode .troubleshooting-grid li {
-    color: #33291f;
-}
+} 
 
 /****** Troubleshooting Video Section ******/
 
@@ -1065,9 +1057,19 @@ body.light-mode #hardware-comparison tbody tr:hover td {
 /****** Hardware Table Mobile Layout ******/
 
 @media (max-width: 600px) {
+
     #hardware-comparison th,
     #hardware-comparison td {
         padding: 8px;
         font-size: 13px;
     }
+}
+
+
+body.light-mode #contact>p {
+    color: #f5eadb !important;
+}
+
+body.light-mode #resources article p {
+    color: #f5eadb !important;
 }
