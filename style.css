@@ -996,3 +996,78 @@ body.light-mode #component-info {
         padding: 15px;
     }
 }
+
+
+/****** Hardware Comparison Table ******/
+
+#hardware-comparison {
+    margin-top: 40px;
+}
+
+#hardware-comparison h2 {
+    color: #e4b56f;
+}
+
+#hardware-comparison table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#hardware-comparison th,
+#hardware-comparison td {
+    border: 1px solid #75634b;
+    padding: 15px;
+    text-align: left;
+}
+
+#hardware-comparison th {
+    background-color: #37312a;
+    color: #e4b56f;
+}
+
+#hardware-comparison td {
+    background-color: #2d2924;
+    color: #f5eadb;
+}
+
+/****** Hardware Table Hover Effect ******/
+
+#hardware-comparison tbody tr:hover td {
+    background-color: #443b30;
+}
+
+/****** Light Mode - Hardware Table ******/
+
+body.light-mode #hardware-comparison h2 {
+    color: #865213;
+}
+
+body.light-mode #hardware-comparison th {
+    background-color: #e5d5bf;
+    color: #865213;
+}
+
+body.light-mode #hardware-comparison td {
+    background-color: #fffaf1;
+    color: #33291f;
+    border-color: #c8aa83;
+}
+
+body.light-mode #hardware-comparison th {
+    border-color: #c8aa83;
+}
+
+body.light-mode #hardware-comparison tbody tr:hover td {
+    background-color: #f0dfc8;
+}
+
+/****** Hardware Table Mobile Layout ******/
+
+@media (max-width: 600px) {
+    #hardware-comparison th,
+    #hardware-comparison td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
