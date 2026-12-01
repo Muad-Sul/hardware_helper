@@ -260,7 +260,7 @@ if (contactForm) {
 
         // Display confirmation
         feedback.textContent =
-            "Form validated successfully! This is a demo, so your message was not sent.";
+            "Form validated successfully!";
 
         // Clear the form
         contactForm.reset();
@@ -388,7 +388,7 @@ if (pcCanvas) {
         const componentInfo = document.getElementById("component-info");
 
         // Check if the CPU was clicked
-        
+
         /****** Detect Hardware Component Clicks ******/
 
         // CPU
